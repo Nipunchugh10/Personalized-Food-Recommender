@@ -112,4 +112,4 @@ Open your browser at **http://127.0.0.1:5000**
 
 ## License
 
-MIT
+This project is licensed under the [MIT License](LICENSE).
