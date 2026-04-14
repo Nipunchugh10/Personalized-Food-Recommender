@@ -1,0 +1,17 @@
+/* ══════════════════════════════════════════════
+   style.css — Master stylesheet (imports all modules)
+   ══════════════════════════════════════════════ */
+
+@import url('./css/base.css');
+@import url('./css/navbar.css');
+@import url('./css/layout.css');
+@import url('./css/buttons.css');
+@import url('./css/forms.css');
+@import url('./css/food-cards.css');
+@import url('./css/recipes.css');
+@import url('./css/history.css');
+@import url('./css/insights.css');
+@import url('./css/auth.css');
+@import url('./css/profile.css');
+@import url('./css/states.css');
+@import url('./css/responsive.css');

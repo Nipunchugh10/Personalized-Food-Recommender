@@ -1,0 +1,61 @@
+<!-- ─── Tab: Recommend ─── -->
+<section id="tab-recommend" class="tab-content active" style="display:block;">
+    <div class="section-header">
+        <h1>What should you eat?</h1>
+        <p class="section-desc">Tell us how you're feeling and we'll find the perfect meal — personalized to your taste.</p>
+    </div>
+
+    <div class="form-container glass-card">
+        <form id="recommend-form">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="mood-select">
+                        <span class="label-icon">😊</span> How are you feeling?
+                    </label>
+                    <select name="mood" id="mood-select">
+                        <option value="happy">Happy & Energetic</option>
+                        <option value="sad">A bit down / Sad</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="weather-select">
+                        <span class="label-icon">🌤️</span> What's the weather like?
+                    </label>
+                    <select name="weather" id="weather-select">
+                        <option value="sunny">Sunny / Warm</option>
+                        <option value="rainy">Rainy / Gloomy</option>
+                        <option value="cold">Cold / Freezing</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="time-select">
+                        <span class="label-icon">🕐</span> What time is it?
+                    </label>
+                    <select name="time" id="time-select">
+                        <option value="morning">Morning / Daytime</option>
+                        <option value="night">Evening / Night</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="diet-select">
+                        <span class="label-icon">🥗</span> Dietary preference?
+                    </label>
+                    <select name="diet" id="diet-select">
+                        <option value="any">None / Surprise me!</option>
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="gluten-free">Gluten-Free</option>
+                        <option value="pescatarian">Pescatarian</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary" id="recommend-btn">Get Recommendations 🚀</button>
+        </form>
+    </div>
+
+    <div id="results-area"></div>
+</section>

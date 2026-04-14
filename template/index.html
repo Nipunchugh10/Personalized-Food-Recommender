@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Hub — Smart Personalized Food Recommender</title>
+    <meta name="description"
+        content="Personalized food recommendations based on your mood, weather, dietary preferences, and taste profile.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    {% include 'partials/_auth_modal.html' %}
+
+    <!-- ═══ App Shell ═══ -->
+    <div id="app-shell">
+        {% include 'partials/_nav.html' %}
+
+        <main class="main-content">
+            {% include 'partials/_tab_recommend.html' %}
+            {% include 'partials/_tab_explore.html' %}
+            {% include 'partials/_tab_favorites.html' %}
+            {% include 'partials/_tab_history.html' %}
+            {% include 'partials/_tab_insights.html' %}
+            {% include 'partials/_tab_profile.html' %}
+        </main>
+    </div>
+
+    <!-- ─── Recipe Modal ─── -->
+    <div id="recipe-modal" class="modal-overlay" onclick="if(event.target===this)App.closeModal()">
+        <div class="modal-body" id="recipe-modal-content"></div>
+    </div>
+
+    <!-- ─── Toast Notifications ─── -->
+    <div id="toast-container"></div>
+
+    <!-- ─── JavaScript modules (load order matters) ─── -->
+    <script src="{{ url_for('static', filename='js/core.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/utils.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/auth.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/nav.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/recommend.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/favorites.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/history.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/insights.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/profile.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/search.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/boot.js') }}"></script>
+</body>
+
+</html>

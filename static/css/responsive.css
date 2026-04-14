@@ -1,0 +1,121 @@
+/* ══════════════════════════════════════════════
+   Responsive — All media queries
+   ══════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 0.75rem 1rem;
+        gap: 0.5rem;
+    }
+
+    .nav-tabs {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 0.25rem;
+    }
+
+    .nav-tabs::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-tab {
+        font-size: 0.78rem;
+        padding: 0.4rem 0.7rem;
+    }
+
+    .main-content {
+        padding: 1.5rem 1rem 3rem;
+    }
+
+    .section-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .glass-card {
+        padding: 1.5rem;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recipe-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-number {
+        font-size: 1.5rem;
+    }
+
+    .personality-title {
+        font-size: 1.4rem;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-form .btn-primary {
+        width: 100%;
+    }
+
+    .modal-body {
+        margin: 1rem 0;
+    }
+
+    .ingredients-list {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+
+    .profile-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-avatar-large {
+        font-size: 3.5rem;
+    }
+
+    .profile-display-name {
+        font-size: 1.4rem;
+    }
+
+    .auth-card {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-header h1 {
+        font-size: 1.4rem;
+    }
+
+    .section-desc {
+        font-size: 0.85rem;
+    }
+
+    .food-emoji {
+        font-size: 2.5rem;
+    }
+
+    .personality-emoji {
+        font-size: 3rem;
+    }
+}
